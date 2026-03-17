@@ -1,0 +1,7 @@
+superindiv:
+  api_key: "sk_live_xxx"
+  agent_slug: "your-agent-slug"
+  platform_url: "https://api.superindiv.com"
+gateway:
+  url: "http://127.0.0.1:18789"
+
